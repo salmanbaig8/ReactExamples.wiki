@@ -11,6 +11,9 @@ ES7:
 myProperty = 'value';
 myMethod = () => {..}
 
+proper script version: To avoid lint checks issue
+create-react-app my-app --scripts-version 1.1.5
+
 Links:
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const
